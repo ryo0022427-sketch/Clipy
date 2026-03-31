@@ -1,47 +1,47 @@
-# Claude Code: 6 Github Repositories to 10x Your Next Project
+# Claude Code：次のプロジェクトを10倍加速させる6つのGitHubリポジトリ
 
-*Wed Mar 25 2026*
+*2026年3月25日（水）*
 
-## TL;DR
+## まとめ
 
-- Boost your terminal workflow by adding smart AI skills, better memory, and direct server connections to your project.
-- Stop your AI from losing focus during long coding sessions by using tools that manage its memory.
-- Automatically generate professional user interfaces and backend setups without writing long, complicated prompts.
-- Easily understand the difference between claude code vs claude when building real-world software.
+- スマートなAIスキル、優れたメモリ管理、サーバーへの直接接続をプロジェクトに追加して、ターミナルワークフローを強化しましょう。
+- メモリを管理するツールを使って、長時間のコーディングセッション中にAIが集中力を失うのを防ぎましょう。
+- 長く複雑なプロンプトを書かなくても、プロフェッショナルなUIやバックエンドの設定を自動生成できます。
+- 実際のソフトウェア開発におけるClaude CodeとClaudeの違いを簡単に理解できます。
 
-## Introduction: The New Standard for AI Coding
+## はじめに：AIコーディングの新しいスタンダード
 
-When developers compare claude code vs claude for their daily work, the main difference is control. The standard web interface is great for general questions, but it cannot access the local files on your computer. That is why using it directly in your command line (terminal) changes everything. By adding community tools like openclaw and teamwork frameworks like claude cowork, your terminal becomes incredibly powerful.
+開発者がClaude CodeとClaudeを日常業務で比較する場合、最大の違いは「コントロール性」です。通常のWebインターフェースは一般的な質問には最適ですが、ローカルファイルにアクセスすることはできません。だからこそ、コマンドライン（ターミナル）から直接使用することで全てが変わります。openclawのようなコミュニティツールやclaude coworkのようなチームワークフレームワークを追加することで、ターミナルは非常に強力になります。
 
-The open-source community has built amazing, free extensions that change how developers work. Instead of constantly copying and pasting code between your browser and your editor, you can now run everything from your command line. We have put together the top 6 community repositories that will make your coding process much faster and easier.
+オープンソースコミュニティは、開発者の働き方を変える素晴らしい無料の拡張機能を構築してきました。ブラウザとエディタの間でコードを何度もコピー＆ペーストする代わりに、すべてをコマンドラインから実行できるようになりました。ここでは、コーディングプロセスをより速く簡単にする、厳選された6つのコミュニティリポジトリを紹介します。
 
-## Fundamental Claude Code Concepts
+## Claude Codeの基本概念
 
-### What is Claude Code?
+### Claude Codeとは？
 
-If you are wondering what is claude code, it is an AI coding assistant built by Anthropic that lives right inside your terminal. It reads your entire project and helps you write features using plain English. Once installed, you can make it even smarter by adding specialized "Skills" or custom server connections. This means you save hours of time because you never have to manually copy text back and forth again.
+Claude Codeとは、Anthropicが開発した、ターミナル上で動作するAIコーディングアシスタントです。プロジェクト全体を読み取り、自然な言葉で機能の実装を手助けしてくれます。インストール後は、専用の「スキル」やカスタムサーバー接続を追加することでさらに賢くすることができます。これにより、手動でテキストをコピー＆ペーストする必要がなくなり、何時間もの時間を節約できます。
 
-## Elevating Your Developer Skill and UI Execution
+## 開発スキルとUI実装の向上
 
 ### 1. obra/superpowers
 
-This tool turns your AI assistant into a senior developer that plans carefully before writing any code. It gives your terminal a simple 7-step workflow: it brainstorms, writes a plan, and then codes using test-driven development. Instead of guessing, it acts like a highly disciplined engineer.
+このツールは、AIアシスタントをコードを書く前に慎重に計画を立てるシニアエンジニアに変えます。ブレインストーミング、計画作成、テスト駆動開発によるコーディングという、シンプルな7ステップのワークフローをターミナルに提供します。推測で動くのではなく、規律正しいエンジニアのように振る舞います。
 
-**How you can use it:** You can use this to map out complex new features, write solid test cases before coding, and break down massive projects into small, manageable tasks. [View the obra/superpowers repository on GitHub](https://github.com/obra/superpowers).
+**使い方：** 複雑な新機能のマッピング、コーディング前のテストケースの作成、大規模プロジェクトを小さく管理しやすいタスクに分割するために活用できます。[GitHubでobra/superpowersリポジトリを見る](https://github.com/obra/superpowers)。
 
 ```bash
-# Install the superpowers framework globally
+# superpowersフレームワークをグローバルにインストール
 /plugin marketplace add obra/superpowers
 ```
 
 ### 2. nextlevelbuilder/ui-ux-pro-max-skill
 
-If you want your AI to build beautiful, professional user interfaces every time, this tool is a must-have. It gives the AI access to hundreds of color palettes, font pairings, and UX guidelines. Before writing any code, it creates a custom design system for your project. It works perfectly with React, Next.js, Vue, Tailwind, and more.
+AIに毎回美しくプロフェッショナルなUIを構築させたい場合、このツールは必須です。何百ものカラーパレット、フォントペアリング、UXガイドラインへのアクセスをAIに提供します。コードを書く前に、プロジェクト用のカスタムデザインシステムを作成します。React、Next.js、Vue、Tailwindなどと完璧に連携します。
 
-**How you can use it:** Use this to instantly generate modern dashboard layouts, create consistent UI components across your app, or quickly style a landing page without needing a designer. [View the nextlevelbuilder/ui-ux-pro-max-skill repository on GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
+**使い方：** モダンなダッシュボードレイアウトの即時生成、アプリ全体で一貫したUIコンポーネントの作成、デザイナーなしでのランディングページのスタイリングに活用できます。[GitHubでnextlevelbuilder/ui-ux-pro-max-skillリポジトリを見る](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)。
 
 ```javascript
-// Example configuration for the UI/UX skill initialization
+// UI/UXスキル初期化の設定例
 export const designConfig = {
   theme: "modern",
   framework: "nextjs",
@@ -50,56 +50,56 @@ export const designConfig = {
 };
 ```
 
-## Advanced Documentation and Context Management
+## 高度なドキュメント管理とコンテキスト管理
 
 ### 3. gsd-build/get-shit-done
 
-When using AI for long coding sessions, it often loses focus or "forgets" things over time. This tool fixes that problem. It gives every new task a fresh memory window and switches the AI between different roles like Product Manager, Architect, and Developer to keep it perfectly on track.
+AIを長時間のコーディングセッションで使用すると、時間の経過とともに集中力を失ったり、情報を「忘れて」しまうことがあります。このツールはその問題を解決します。新しいタスクごとに新鮮なメモリウィンドウを提供し、プロダクトマネージャー、アーキテクト、デベロッパーなどの異なる役割にAIを切り替えて、完璧に軌道を維持します。
 
-**How you can use it:** Use this for building massive full-stack applications, managing long-term coding projects without restarting your chat, and ensuring the AI stays accurate during complex bug fixes. [View the gsd-build/get-shit-done repository on GitHub](https://github.com/gsd-build/get-shit-done).
+**使い方：** 大規模なフルスタックアプリケーションの構築、チャットを再起動せずに長期的なコーディングプロジェクトを管理、複雑なバグ修正中にAIの正確性を確保するために活用できます。[GitHubでgsd-build/get-shit-doneリポジトリを見る](https://github.com/gsd-build/get-shit-done)。
 
 ### 4. thedotmack/claude-mem
 
-This tool gives your terminal a permanent memory. Every coding decision, bug fix, and project detail is saved, compressed, and fed back to the AI the next time you open your terminal. This means you never have to re-explain your project again. It even includes a local webpage where you can read through your coding history.
+このツールはターミナルに永続的なメモリを提供します。すべてのコーディング上の意思決定、バグ修正、プロジェクトの詳細が保存・圧縮され、次回ターミナルを開いたときにAIにフィードバックされます。つまり、プロジェクトについて再度説明する必要がなくなります。コーディング履歴を閲覧できるローカルWebページも含まれています。
 
-**How you can use it:** You can use it to maintain context across multiple days of coding, keep track of why certain technical decisions were made, and onboard the AI instantly when returning to an old project. [View the thedotmack/claude-mem repository on GitHub](https://github.com/thedotmack/claude-mem).
+**使い方：** 複数日にわたるコーディングでコンテキストを維持、特定の技術的決定が行われた理由を追跡、古いプロジェクトに戻る際にAIを即座にオンボーディングするために活用できます。[GitHubでthedotmack/claude-memリポジトリを見る](https://github.com/thedotmack/claude-mem)。
 
 ```bash
-# Start the local memory viewer daemon
+# ローカルメモリビューアのデーモンを起動
 npx claude-mem serve --port 37777
 ```
 
-## Anthropic Ecosystem and Code Orchestration
+## Anthropicエコシステムとコードオーケストレーション
 
 ### 5. hesreallyhim/awesome-claude-code
 
-This is a master list of the best extensions and tools for your AI coding terminal. It is a community-driven collection of top-tier commands, plugins, and orchestrators that have all been highly reviewed for quality. If you want to see what is possible, this is the perfect starting point.
+これは、AIコーディングターミナル向けの最高の拡張機能とツールのマスターリストです。品質が高く評価されたトップクラスのコマンド、プラグイン、オーケストレーターのコミュニティ主導のコレクションです。何が可能かを知りたい場合、これが最適な出発点です。
 
-**How you can use it:** Use this repo to discover new plugins tailored to your specific tech stack, find tools like openclaw to enhance your workflow, and stay updated on the absolute best AI developer tools available. [View the hesreallyhim/awesome-claude-code repository on GitHub](https://github.com/hesreallyhim/awesome-claude-code).
+**使い方：** 特定の技術スタックに合わせたプラグインの発見、openclawのようなワークフロー強化ツールの検索、最高のAI開発者ツールの最新情報の把握に活用できます。[GitHubでhesreallyhim/awesome-claude-codeリポジトリを見る](https://github.com/hesreallyhim/awesome-claude-code)。
 
 ### 6. czlonkowski/n8n-mcp
 
-If you build backend automations, this tool helps your AI create n8n workflows without making mistakes. It connects the AI directly to hundreds of automation nodes. Instead of guessing how to connect services, the AI looks up the exact requirements and tests everything before deploying.
+バックエンドの自動化を構築する場合、このツールはAIがミスなくn8nワークフローを作成するのを支援します。AIを何百もの自動化ノードに直接接続します。サービスの接続方法を推測する代わりに、AIが正確な要件を調べ、デプロイ前にすべてをテストします。
 
-**How you can use it:** You can use it to rapidly build API integrations, automate data syncing between different apps, and set up complex backend triggers in minutes instead of hours. This is especially helpful if you use claude cowork setups to share pipelines. [View the czlonkowski/n8n-mcp repository on GitHub](https://github.com/czlonkowski/n8n-mcp).
+**使い方：** APIインテグレーションの迅速な構築、異なるアプリ間のデータ同期の自動化、数時間かかっていた複雑なバックエンドトリガーを数分でセットアップするために活用できます。claude coworkのセットアップでパイプラインを共有する場合に特に便利です。[GitHubでczlonkowski/n8n-mcpリポジトリを見る](https://github.com/czlonkowski/n8n-mcp)。
 
-## Framework Comparison
+## フレームワーク比較
 
-| Repository Name | Primary Function | Key Benefit |
+| リポジトリ名 | 主な機能 | 主なメリット |
 |---|---|---|
-| obra/superpowers | Workflow Orchestration | Enforces strict Test-Driven Development. |
-| ui-ux-pro-max-skill | Frontend Generation | Enforces strict design system rules. |
-| get-shit-done | Context Management | Prevents the AI from losing focus. |
-| claude-mem | Persistent Memory | Stops you from repeating yourself. |
-| awesome-claude-code | Plugin Directory | A curated list of the best tools. |
-| n8n-mcp | Node Automation | Tests configurations before deploying. |
+| obra/superpowers | ワークフローオーケストレーション | 厳格なテスト駆動開発を実施。 |
+| ui-ux-pro-max-skill | フロントエンド生成 | 厳格なデザインシステムルールを適用。 |
+| get-shit-done | コンテキスト管理 | AIの集中力低下を防止。 |
+| claude-mem | 永続メモリ | 同じ説明の繰り返しを排除。 |
+| awesome-claude-code | プラグインディレクトリ | 最高のツールの厳選リスト。 |
+| n8n-mcp | ノード自動化 | デプロイ前に設定をテスト。 |
 
-## Conclusion
+## まとめ
 
-The claude code vs claude debate is easily settled once you see how customizable the terminal really is. By using community tools like openclaw and collaboration features from claude cowork, your command line becomes an amazing productivity engine. Adding these six repositories transforms your AI from a simple chatbot into a powerful, automated engineering partner.
+Claude CodeとClaudeの議論は、ターミナルがいかにカスタマイズ可能かを見れば簡単に決着がつきます。openclawのようなコミュニティツールやclaude coworkのコラボレーション機能を使うことで、コマンドラインは驚異的な生産性エンジンになります。これら6つのリポジトリを追加することで、AIは単純なチャットボットから強力な自動化エンジニアリングパートナーへと変貌します。
 
-## Frequently Asked Questions
+## よくある質問
 
-### What is the most important tool here?
+### ここで最も重要なツールは何ですか？
 
-If you only install one tool, start with thedotmack/claude-mem. Having a permanent memory is the biggest game-changer in AI development, as it instantly improves the quality of all your future coding sessions.
+1つだけインストールするなら、thedotmack/claude-memから始めましょう。永続的なメモリを持つことはAI開発における最大のゲームチェンジャーであり、今後のすべてのコーディングセッションの品質を即座に向上させます。
